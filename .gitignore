@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+backend/venv/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+secrets.*
+
+# Logs
+*.log
+backend/pip_install.log
+
+# Runtime data (generated locally)
+data/chroma_db/
+data/uploads/
+
+# Claude local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
